@@ -1,0 +1,49 @@
+# Node.js and npm
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Vite (Vue's common build tool)
+dist/
+dist-ssr/
+vite.config.js.timestamp-*
+.vite/
+
+# Build and cache
+.cache/
+coverage/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Testing
+/cypress/videos/
+/cypress/screenshots/
+
+# Dependency directories
+/bower_components/
+
+# Optional: Ignore local development files
+*.local
+
+# Optional: Ignore Pico CSS if copied manually (from your previous context)
+public/css/pico.min.css
